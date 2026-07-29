@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weather App | ApexPlanet</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+ApexPlanet Software Pvt. Ltd.
+</div>
+
+<nav>
+
+<a href="index.html">Home</a>
+
+<a href="weather.html">Weather App</a>
+
+<a href="todo.html">Todo App</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h1>Weather Application</h1>
+
+<p>Search weather details of any city.</p>
+
+</section>
+
+<section class="weather-container">
+
+<div class="weather-box">
+
+<h2>Search Weather</h2>
+
+<input
+type="text"
+id="city"
+placeholder="Enter City Name">
+
+<button onclick="getWeather()">
+
+Search
+
+</button>
+
+<div id="result">
+
+<h3 id="cityName"></h3>
+
+<img id="icon">
+
+<p id="temp"></p>
+
+<p id="desc"></p>
+
+<p id="humidity"></p>
+
+<p id="wind"></p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+
+©2026 ApexPlanet Software Pvt. Ltd.
+
+</p>
+
+</footer>
+
+<script src="js/weather.js"></script>
+
+</body>
+</html>
